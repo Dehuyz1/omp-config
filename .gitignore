@@ -1,0 +1,20 @@
+# Environment secrets (never commit)
+.env
+*.env.local
+*.pem
+*.key
+
+# Backups & databases
+*.bak
+*.db
+*.db-wal
+*.db-shm
+
+# Caches & logs
+__pycache__/
+*.pyc
+node_modules/
+logs/
+cache/
+.DS_Store
+Thumbs.db

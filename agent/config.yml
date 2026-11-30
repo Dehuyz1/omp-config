@@ -1,0 +1,36 @@
+shellPath: C:\Program Files\Git\bin\bash.exe
+setupVersion: 3
+modelRoles:
+  default: 9router/ag/gemini-4-hydrogen:high
+  slow: 9router/cc/claude-opus-4-8:xhigh
+  plan: 9router/ag/gemini-4-hydrogen:xhigh
+  advisor: 9router/ag/gemini-4-hydrogen:high
+  task: 9router/cc/claude-sonnet-5-5:high
+  vision: 9router/ag/gemini-4-hydrogen:high
+  smol: 9router/cc/claude-haiku-5-5:auto
+  commit: 9router/cc/claude-haiku-5-5:medium
+  memory: 9router/cc/claude-haiku-5-5:low
+  tiny: 9router/cc/claude-haiku-5-5:minimal
+  widget: 9router/cc/claude-haiku-5-5:minimal
+  judge: 9router/cc/claude-haiku-5-5
+browser:
+  relay: true
+task:
+  agentModelOverrides:
+    docs: "@task"
+    reviewer: "@slow"
+    scout: "@smol"
+    security-reviewer: "@slow"
+    sonic: "@smol"
+    task: "@task"
+  disabledAgents: []
+dev:
+  autoqaConsent: granted
+memory:
+  backend: local
+defaultThinkingLevel: high
+update:
+  auto: true
+claudeResets:
+  autoRedeem5h: "no"
+  autoRedeemWeekly: "no"

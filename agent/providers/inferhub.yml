@@ -1,0 +1,2141 @@
+providers:
+  inferhub:
+    baseUrl: https://api.inferhub.dev/v1
+    api: openai-completions
+    apiKey: INFERHUB_API_KEY
+    models:
+      - id: ag/claude-opus-4-6-thinking
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+      - id: ag/claude-opus-5-5
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: ag/claude-sonnet-4-6
+        contextWindow: 1000000
+        maxTokens: 64000
+        input: [text, image]
+      - id: ag/claude-sonnet-5-5
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: ag/gemini-3.8-flash-high
+        contextWindow: 1000000
+        maxTokens: 65536
+        input: [text, image]
+        reasoning: true
+      - id: ag/gemini-4-argon
+        contextWindow: 1000000
+        maxTokens: 65536
+        input: [text, image]
+        reasoning: true
+      - id: ag/gemini-4-carbon
+        contextWindow: 1048576
+        maxTokens: 262144
+        input: [text, image]
+        reasoning: true
+      - id: ali/deepseek-v4-flash-0731
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text]
+      - id: ali/deepseek-v4-pro-0813
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text]
+      - id: ali/deepseek-v4.1-flash
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text, image]
+      - id: ali/deepseek-v4.1-flash-1017
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text, image]
+      - id: ali/glm-5.2
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text]
+        reasoning: true
+      - id: ali/glm-5.3
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text]
+        reasoning: true
+      - id: ali/kimi-k2.7-code
+        contextWindow: 262144
+        maxTokens: 32000
+        input: [text, image]
+      - id: ali/kimi-k3
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text, image]
+        reasoning: true
+      - id: ali/kimi-k3.1-pro
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text, image]
+        reasoning: true
+      - id: ali/qwen3.8-2.4t-a95b
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text]
+      - id: ali/qwen3.8-27b
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text, image]
+      - id: ali/qwen3.8-flash
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text, image]
+      - id: ali/qwen3.8-max
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text, image]
+      - id: ali/qwen3.8-max-0902
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text, image]
+      - id: ali/qwen3.8-omni-flash
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text, image]
+      - id: alicn/deepseek-v4-flash-0731
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text]
+      - id: alicn/deepseek-v4-pro-0813
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text]
+      - id: alicn/deepseek-v4.1-flash
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text, image]
+      - id: alicn/deepseek-v4.1-flash-1017
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text, image]
+      - id: alicn/glm-5.2
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text]
+        reasoning: true
+      - id: alicn/glm-5.3
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text]
+        reasoning: true
+      - id: alicn/kimi-k2.6
+        contextWindow: 262144
+        maxTokens: 32000
+        input: [text, image]
+      - id: alicn/kimi-k2.7-code
+        contextWindow: 262144
+        maxTokens: 32000
+        input: [text, image]
+      - id: alicn/kimi-k3
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text, image]
+        reasoning: true
+      - id: alicn/kimi-k3.1-pro
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text, image]
+        reasoning: true
+      - id: alicn/kimi/kimi-k3.1-pro
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text, image]
+        reasoning: true
+      - id: alicn/kimi/kimi-k3.1-pro-highspeed
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text, image]
+        reasoning: true
+      - id: alicn/qwen3.8-flash
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text, image]
+      - id: alicn/qwen3.8-max
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text, image]
+      - id: alicn/qwen3.8-max-0902
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text, image]
+      - id: alicn/qwen3.8-omni-flash
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text, image]
+      - id: alitp/deepseek-v4-flash-0731
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text]
+      - id: alitp/deepseek-v4-pro
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text]
+      - id: alitp/deepseek-v4-pro-0813
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text]
+      - id: alitp/deepseek-v4.1-flash
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text, image]
+      - id: alitp/deepseek-v4.1-flash-1017
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text, image]
+      - id: alitp/glm-5.2
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text]
+        reasoning: true
+      - id: alitp/glm-5.3
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text]
+        reasoning: true
+      - id: alitp/qwen3.6-flash
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text]
+      - id: alitp/qwen3.7-max
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text]
+      - id: alitp/qwen3.7-plus
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text, image]
+      - id: alitp/qwen3.8-flash
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text, image]
+      - id: alitp/qwen3.8-max
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text, image]
+      - id: anime-xl
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: ant/claude-fable-5
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+      - id: ant/claude-fable-5-1
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+      - id: ant/claude-fable-5-2
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+      - id: ant/claude-haiku-4-5
+        contextWindow: 200000
+        maxTokens: 64000
+        input: [text, image]
+        reasoning: true
+      - id: ant/claude-haiku-5-5
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: ant/claude-opus-4-5
+        contextWindow: 200000
+        maxTokens: 64000
+        input: [text, image]
+        reasoning: true
+      - id: ant/claude-opus-4-6
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: ant/claude-opus-4-7
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: ant/claude-opus-4-8
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: ant/claude-opus-5
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: ant/claude-opus-5-5
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: ant/claude-sonnet-4-6
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: ant/claude-sonnet-5
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: ant/claude-sonnet-5-5
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: cb/deepseek-v4.1-flash
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text, image]
+      - id: cb/deepseek-v4.1-flash-sg
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text, image]
+      - id: cb/gemini-3.1-pro
+        contextWindow: 1000000
+        maxTokens: 65536
+        input: [text, image]
+        reasoning: true
+      - id: cb/glm-5.2
+        contextWindow: 1000000
+        maxTokens: 48000
+        input: [text]
+        reasoning: true
+      - id: cb/glm-5.3
+        contextWindow: 1000000
+        maxTokens: 48000
+        input: [text]
+        reasoning: true
+      - id: cb/glm-5.3-flash
+        contextWindow: 1000000
+        maxTokens: 48000
+        input: [text]
+        reasoning: true
+      - id: cb/gpt-5.3-codex
+        contextWindow: 272000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: cb/hy3
+        contextWindow: 192000
+        maxTokens: 64000
+        input: [text, image]
+        reasoning: true
+      - id: cb/hy4-preview
+        contextWindow: 1000000
+        maxTokens: 64000
+        input: [text, image]
+      - id: cb/hy4free
+        contextWindow: 1000000
+        maxTokens: 64000
+        input: [text, image]
+      - id: cb/kimi-k2.5
+        contextWindow: 164000
+        maxTokens: 32000
+        input: [text, image]
+      - id: cb/kimi-k2.6
+        contextWindow: 262144
+        maxTokens: 32000
+        input: [text, image]
+      - id: cb/kimi-k2.7
+        contextWindow: 262144
+        maxTokens: 32000
+        input: [text, image]
+      - id: cb/kimi-k2.8-preview
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text, image]
+        reasoning: true
+      - id: cb/kimi-k3
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text, image]
+        reasoning: true
+      - id: cb/minimax-m3
+        contextWindow: 1000000
+        maxTokens: 48000
+        input: [text, image]
+      - id: cb/minimax-m3.1-flash
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: cbcn/deepseek-v4-flash
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+      - id: cbcn/deepseek-v4-pro
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text, image]
+      - id: cbcn/deepseek-v4.1-flash
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+      - id: cbcn/glm-5.1
+        contextWindow: 200000
+        maxTokens: 48000
+        input: [text, image]
+      - id: cbcn/glm-5.2
+        contextWindow: 1000000
+        maxTokens: 48000
+        input: [text, image]
+        reasoning: true
+      - id: cbcn/glm-5.3
+        contextWindow: 1000000
+        maxTokens: 48000
+        input: [text, image]
+        reasoning: true
+      - id: cbcn/glm-5.3-flash
+        contextWindow: 1000000
+        maxTokens: 48000
+        input: [text, image]
+        reasoning: true
+      - id: cbcn/hunyuan-image-alpha
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: cbcn/hunyuan-image-alpha-edit
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text, image]
+      - id: cbcn/hy3
+        contextWindow: 192000
+        maxTokens: 64000
+        input: [text, image]
+        reasoning: true
+      - id: cbcn/hy4-preview
+        contextWindow: 1000000
+        maxTokens: 64000
+        input: [text, image]
+      - id: cbcn/hy4free
+        contextWindow: 1000000
+        maxTokens: 64000
+        input: [text, image]
+      - id: cbcn/kimi-k2.5
+        contextWindow: 164000
+        maxTokens: 32000
+        input: [text, image]
+      - id: cbcn/kimi-k2.6
+        contextWindow: 262144
+        maxTokens: 32000
+        input: [text, image]
+      - id: cbcn/kimi-k2.7
+        contextWindow: 262144
+        maxTokens: 32000
+        input: [text, image]
+      - id: cbcn/kimi-k2.8-preview
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text, image]
+        reasoning: true
+      - id: cbcn/kimi-k3
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text, image]
+        reasoning: true
+      - id: cbcn/kimi-k3.1-pro
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text, image]
+        reasoning: true
+      - id: cbcn/minimax-m2.7
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text]
+      - id: cbcn/minimax-m3
+        contextWindow: 1000000
+        maxTokens: 48000
+        input: [text, image]
+      - id: cbcn/minimax-m3.1-flash
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: cc/claude-fable-5
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+      - id: cc/claude-fable-5-1
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+      - id: cc/claude-fable-5-2
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+      - id: cc/claude-haiku-4-5
+        contextWindow: 200000
+        maxTokens: 64000
+        input: [text, image]
+        reasoning: true
+      - id: cc/claude-haiku-5-5
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: cc/claude-opus-4-5
+        contextWindow: 200000
+        maxTokens: 64000
+        input: [text, image]
+        reasoning: true
+      - id: cc/claude-opus-4-6
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: cc/claude-opus-4-7
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: cc/claude-opus-4-8
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: cc/claude-opus-5
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: cc/claude-opus-5-5
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: cc/claude-sonnet-4-6
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: cc/claude-sonnet-5
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: cc/claude-sonnet-5-5
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: claude-fable-5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: claude-fable-5.1
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: claude-fable-5.2
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: claude-haiku-4.5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: claude-haiku-5.5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: claude-opus-4.1
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: claude-opus-4.5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: claude-opus-4.6
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: claude-opus-4.6-thinking
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: claude-opus-4.7
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: claude-opus-4.8
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: claude-opus-5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: claude-opus-5.5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: claude-sonnet-4.5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: claude-sonnet-4.6
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: claude-sonnet-5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: claude-sonnet-5.5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: cmc/MiniMaxAI/MiniMax-M3
+        contextWindow: 1000000
+        maxTokens: 262144
+        input: [text]
+      - id: cmc/Qwen/Qwen3.7-Max
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text]
+      - id: cmc/Qwen/Qwen3.7-Plus
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text]
+      - id: cmc/Qwen/Qwen3.8-Flash
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text]
+      - id: cmc/Qwen/Qwen3.8-Max
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text]
+      - id: cmc/deepseek/deepseek-v4-flash
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text]
+        reasoning: true
+      - id: cmc/deepseek/deepseek-v4-pro
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text]
+        reasoning: true
+      - id: cmc/deepseek/deepseek-v4.1-flash
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text]
+        reasoning: true
+      - id: cmc/deepseek/deepseek-v4.1-flash-fast
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text]
+        reasoning: true
+      - id: cmc/gpt-5.6-luna
+        contextWindow: 1050000
+        maxTokens: 32000
+        input: [text]
+      - id: cmc/gpt-6-luna
+        contextWindow: 1050000
+        maxTokens: 32000
+        input: [text]
+      - id: cmc/inclusionai/ling-3.1-flash
+        contextWindow: 262144
+        maxTokens: 32000
+        input: [text]
+        reasoning: true
+      - id: cmc/inclusionai/ling-3.1-flash-1019
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text]
+        reasoning: true
+      - id: cmc/meituan/LongCat-2.0
+        contextWindow: 1048576
+        maxTokens: 32000
+        input: [text]
+      - id: cmc/meta/muse-spark-1.2
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text]
+      - id: cmc/meta/muse-spark-1.2-contributor
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text]
+      - id: cmc/meta/muse-spark-1.3
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text]
+      - id: cmc/meta/muse-spark-1.3-contributor
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text]
+      - id: cmc/mistral/mistral-large-4
+        contextWindow: 524288
+        maxTokens: 262144
+        input: [text]
+      - id: cmc/moonshotai/Kimi-K2.6
+        contextWindow: 262144
+        maxTokens: 32000
+        input: [text]
+      - id: cmc/moonshotai/Kimi-K2.7-Code
+        contextWindow: 262144
+        maxTokens: 32000
+        input: [text]
+      - id: cmc/moonshotai/Kimi-K2.7-Code-Highspeed
+        contextWindow: 262144
+        maxTokens: 32000
+        input: [text]
+      - id: cmc/moonshotai/Kimi-K3
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text]
+        reasoning: true
+      - id: cmc/moonshotai/Kimi-K3.1-Pro
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text]
+        reasoning: true
+      - id: cmc/tencent/hy4-preview
+        contextWindow: 1048576
+        maxTokens: 64000
+        input: [text]
+      - id: cmc/xai/grok-4.5
+        contextWindow: 500000
+        maxTokens: 32000
+        input: [text]
+      - id: cmc/xai/grok-4.6
+        contextWindow: 500000
+        maxTokens: 32000
+        input: [text]
+      - id: cmc/xai/grok-4.7
+        contextWindow: 500000
+        maxTokens: 32000
+        input: [text]
+      - id: cmc/xiaomi/mimo-v2.6-flash
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text]
+      - id: cmc/xiaomi/mimo-v2.6-pro
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text]
+      - id: cmc/z-ai/glm-5.3-flash
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text]
+        reasoning: true
+      - id: cmc/z-ai/glm-5.3-flashx
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text]
+        reasoning: true
+      - id: cmc/zai-org/GLM-5.2
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text]
+        reasoning: true
+      - id: cmc/zai-org/GLM-5.3
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text]
+        reasoning: true
+      - id: composer-2.5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: concept-art
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: cx/gpt-5.6-luna
+        contextWindow: 272000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: cx/gpt-5.6-sol
+        contextWindow: 272000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: cx/gpt-5.6-terra
+        contextWindow: 272000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: cx/gpt-6-astra
+        contextWindow: 272000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: cx/gpt-6-luna
+        contextWindow: 272000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: cx/gpt-6-sol
+        contextWindow: 272000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: cx/gpt-6.1-sol
+        contextWindow: 500000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: cx/gpt-6.1-terra
+        contextWindow: 500000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: cx/gpt-image-2-codex
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: deepseek-v4-flash
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: deepseek-v4-pro
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: deepseek-v4.1-flash
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: deepseek-v4.1-flash-1017
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: deepseek-v4.1-flash-fast
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: deepseek-v4.1-flash-sg
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: ds/deepseek-flash
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text]
+        reasoning: true
+      - id: ds/deepseek-v4-pro
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text]
+        reasoning: true
+      - id: ember-1
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: flux-3-video
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: flux-dev
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: flux-kontext-max
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: flux-kontext-pro
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: flux-pro-2.0
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: flux-schnell
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: fw/deepseek-v4p1-flash
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text]
+      - id: fw/deepseek-v4p1-flash-1017
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text]
+      - id: fw/ember-1
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text]
+      - id: fw/glm-5p3
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text]
+      - id: fw/glm-5p3-flash
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text]
+      - id: fw/kimi-k3
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text]
+      - id: fw/kimi-k3p1-pro
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text]
+      - id: fw/minimax-m3
+        contextWindow: 1000000
+        maxTokens: 524288
+        input: [text]
+      - id: fw/minimax-m3p1-flash
+        contextWindow: 1000000
+        maxTokens: 524288
+        input: [text]
+      - id: fw/muse-spark-open
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text]
+      - id: fw/qwen3p8-max
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text]
+      - id: gemini-2.5-flash-image
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gemini-2.5-flash-image-microusd
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gemini-3.0-pro-image
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gemini-3.1-flash-image
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gemini-3.1-pro
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gemini-3.1-pro-high
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gemini-3.6-flash
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gemini-3.7-flash
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gemini-3.8-flash
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gemini-4-argon
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gemini-4-argon-contributor
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gemini-4-carbon
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gemini-image-2
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gemini-omni-1.1-flash-preview
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gemini-omni-flash
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: glm-4.6v
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: glm-4.7
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: glm-5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: glm-5-turbo
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: glm-5.1
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: glm-5.2
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: glm-5.3
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: glm-5.3-flash
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: glm-5.3-flashx
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gpt-5.3-codex
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gpt-5.4
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gpt-5.4-mini
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gpt-5.5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gpt-5.6-luna
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gpt-5.6-sol
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gpt-5.6-terra
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gpt-6-astra
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gpt-6-astra-pro
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gpt-6-luna
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gpt-6-luna-pro
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gpt-6-sol
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gpt-6-sol-pro
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gpt-6.1-sol
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gpt-6.1-sol-pro
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gpt-6.1-terra
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gpt-image-1.5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gpt-image-2
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gpt-image-2-codex
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gpt-image-2-microusd
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gpt-image-2.5-flare
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gpt-image-2.5-sunburst
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: gpt-oss-120b
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: graphic-design
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: grok-4.5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: grok-4.6
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: grok-4.7
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: grok-4.7-build-fast
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: grok-imagine-1.5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: grok/grok-4.5
+        contextWindow: 500000
+        maxTokens: 32000
+        input: [text, image]
+        reasoning: true
+      - id: grok/grok-4.6
+        contextWindow: 500000
+        maxTokens: 32000
+        input: [text]
+      - id: grok/grok-4.7
+        contextWindow: 500000
+        maxTokens: 32000
+        input: [text]
+      - id: grok/grok-4.7-build-fast
+        contextWindow: 500000
+        maxTokens: 32000
+        input: [text]
+        reasoning: true
+      - id: hailuo-03
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: hailuo-2_3
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: hailuo-2_3-fast
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: happy-horse
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: happy-horse-1.1
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: hunyuan-image-alpha
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: hunyuan-image-alpha-edit
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: hy3
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: hy4
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: hy4-preview
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: ideogram-v3.0
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: ideogram-v4.0
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: illustrative-albedo
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kcai/k3
+        contextWindow: 262144
+        maxTokens: 131072
+        input: [text, image]
+        reasoning: true
+      - id: kcai/k3-256k
+        contextWindow: 262144
+        maxTokens: 131072
+        input: [text, image]
+        reasoning: true
+      - id: kcai/k3.1-pro
+        contextWindow: 262144
+        maxTokens: 131072
+        input: [text, image]
+        reasoning: true
+      - id: kcai/k3.1-pro-highspeed
+        contextWindow: 262144
+        maxTokens: 131072
+        input: [text, image]
+        reasoning: true
+      - id: kcai/kimi-for-coding
+        contextWindow: 1048576
+        maxTokens: 32000
+        input: [text, image]
+        reasoning: true
+      - id: kcai/kimi-for-coding-highspeed
+        contextWindow: 262144
+        maxTokens: 32000
+        input: [text, image]
+      - id: kimi-for-coding
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kimi-for-coding-highspeed
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kimi-k2.5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kimi-k2.6
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kimi-k2.7
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kimi-k2.7-code
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kimi-k2.7-code-highspeed
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kimi-k2.8-preview
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kimi-k3
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kimi-k3.1-pro
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kimi-k3.1-pro-highspeed
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kimi-k3.1-pro-highspeed-tokens
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kimi-k3.1-pro-tokens
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kino-xl
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kiro-deepseek-3.2
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kiro-glm-5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kiro-gpt-5.6
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kiro-gpt-5.6-luna
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kiro-gpt-5.6-sol
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kiro-gpt-5.6-terra
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kiro-haiku-4.5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kiro-kimi-k3
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kiro-minimax-m2.1
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kiro-minimax-m2.5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kiro-opus-4.5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kiro-opus-4.6
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kiro-opus-4.7
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kiro-opus-4.8
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kiro-opus-5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kiro-opus-5.5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kiro-qwen3-coder-next
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kiro-sonnet-4.5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kiro-sonnet-4.6
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kiro-sonnet-5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kiro-sonnet-5.5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kiro/claude-haiku-4.5
+        contextWindow: 200000
+        maxTokens: 64000
+        input: [text, image]
+        reasoning: true
+      - id: kiro/claude-opus-4.5
+        contextWindow: 200000
+        maxTokens: 64000
+        input: [text, image]
+        reasoning: true
+      - id: kiro/claude-opus-4.6
+        contextWindow: 1000000
+        maxTokens: 64000
+        input: [text, image]
+        reasoning: true
+      - id: kiro/claude-opus-4.7
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: kiro/claude-opus-4.8
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: kiro/claude-opus-5
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: kiro/claude-opus-5.5
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: kiro/claude-sonnet-4.6
+        contextWindow: 1000000
+        maxTokens: 64000
+        input: [text, image]
+        reasoning: true
+      - id: kiro/claude-sonnet-5
+        contextWindow: 1000000
+        maxTokens: 64000
+        input: [text, image]
+        reasoning: true
+      - id: kiro/claude-sonnet-5.5
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: kiro/deepseek-3.2
+        contextWindow: 164000
+        maxTokens: 64000
+        input: [text]
+      - id: kiro/glm-5
+        contextWindow: 200000
+        maxTokens: 64000
+        input: [text]
+      - id: kiro/gpt-5.6-luna
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: kiro/gpt-5.6-sol
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: kiro/gpt-5.6-terra
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: kiro/kimi-k3
+        contextWindow: 1000000
+        maxTokens: 64000
+        input: [text, image]
+        reasoning: true
+      - id: kiro/minimax-m2.1
+        contextWindow: 196000
+        maxTokens: 64000
+        input: [text]
+      - id: kiro/minimax-m2.5
+        contextWindow: 196000
+        maxTokens: 64000
+        input: [text]
+      - id: kiro/qwen3-coder-next
+        contextWindow: 256000
+        maxTokens: 64000
+        input: [text]
+      - id: kling-2.1
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kling-2.5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kling-2.5-turbo-standard
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kling-2.6
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kling-3.0
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kling-3.0-turbo
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kling-video-o-1
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kling-video-o-3
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: kling-video-v3
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: krea-2
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: krea-2-turbo
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: lifelike-vision
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: lightning-xl
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: ling-3.1-flash
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: ling-3.1-flash-1019
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: longcat-2.0
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: ltxv-2.3-fast
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: ltxv-2.3-pro
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: lucid-origin
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: lucid-realism
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: mai/muse-spark-1.1
+        contextWindow: 1048576
+        maxTokens: 32000
+        input: [text, image]
+        reasoning: true
+      - id: mai/muse-spark-1.2
+        contextWindow: 1048576
+        maxTokens: 32000
+        input: [text, image]
+        reasoning: true
+      - id: mai/muse-spark-1.2-contributor
+        contextWindow: 1048576
+        maxTokens: 32000
+        input: [text, image]
+        reasoning: true
+      - id: mai/muse-spark-1.3
+        contextWindow: 1048576
+        maxTokens: 32000
+        input: [text, image]
+        reasoning: true
+      - id: mai/muse-spark-1.3-contributor
+        contextWindow: 1048576
+        maxTokens: 32000
+        input: [text, image]
+        reasoning: true
+      - id: mai/muse-wonder-1.0
+        contextWindow: 1048576
+        maxTokens: 32000
+        input: [text, image]
+        reasoning: true
+      - id: mimo-v2.5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: mimo-v2.5-pro
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: mimo-v2.6-flash
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: mimo-v2.6-pro
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: mimo/mimo-v2.6-flash
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text, image]
+      - id: mimo/mimo-v2.6-pro
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text]
+      - id: mimotp/mimo-v2.6-flash
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text, image]
+      - id: mimotp/mimo-v2.6-pro
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text]
+      - id: minimax-m2
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: minimax-m2.1
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: minimax-m2.1-highspeed
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: minimax-m2.5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: minimax-m2.5-highspeed
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: minimax-m2.7
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: minimax-m2.7-highspeed
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: minimax-m3
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: minimax-m3.1-flash
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: minimax-m3.1-flash-preview
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: minimax-video-h3
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: mistral-large-4
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: mistral-medium-3.5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: mm/MiniMax-M2
+        contextWindow: 204800
+        maxTokens: 32000
+        input: [text]
+      - id: mm/MiniMax-M2.1
+        contextWindow: 204800
+        maxTokens: 32000
+        input: [text]
+      - id: mm/MiniMax-M2.1-highspeed
+        contextWindow: 204800
+        maxTokens: 32000
+        input: [text]
+      - id: mm/MiniMax-M2.5
+        contextWindow: 204800
+        maxTokens: 32000
+        input: [text]
+      - id: mm/MiniMax-M2.5-highspeed
+        contextWindow: 204800
+        maxTokens: 32000
+        input: [text]
+      - id: mm/MiniMax-M2.7
+        contextWindow: 204800
+        maxTokens: 32000
+        input: [text]
+      - id: mm/MiniMax-M2.7-highspeed
+        contextWindow: 204800
+        maxTokens: 32000
+        input: [text]
+      - id: mm/MiniMax-M3
+        contextWindow: 1000000
+        maxTokens: 524288
+        input: [text, image]
+      - id: mm/MiniMax-M3.1-Flash
+        contextWindow: 1000000
+        maxTokens: 524288
+        input: [text, image]
+        reasoning: true
+      - id: mm/MiniMax-M3.1-Flash-Preview
+        contextWindow: 1000000
+        maxTokens: 524288
+        input: [text, image]
+        reasoning: true
+      - id: mmcn/MiniMax-M2
+        contextWindow: 204800
+        maxTokens: 32000
+        input: [text]
+      - id: mmcn/MiniMax-M2.1
+        contextWindow: 204800
+        maxTokens: 32000
+        input: [text]
+      - id: mmcn/MiniMax-M2.1-highspeed
+        contextWindow: 204800
+        maxTokens: 32000
+        input: [text]
+      - id: mmcn/MiniMax-M2.5
+        contextWindow: 204800
+        maxTokens: 32000
+        input: [text]
+      - id: mmcn/MiniMax-M2.5-highspeed
+        contextWindow: 204800
+        maxTokens: 32000
+        input: [text]
+      - id: mmcn/MiniMax-M2.7
+        contextWindow: 204800
+        maxTokens: 32000
+        input: [text]
+      - id: mmcn/MiniMax-M2.7-highspeed
+        contextWindow: 204800
+        maxTokens: 32000
+        input: [text]
+      - id: mmcn/MiniMax-M3
+        contextWindow: 1000000
+        maxTokens: 524288
+        input: [text, image]
+      - id: mmcn/MiniMax-M3.1-Flash
+        contextWindow: 1000000
+        maxTokens: 524288
+        input: [text, image]
+        reasoning: true
+      - id: mmcn/MiniMax-M3.1-Flash-Preview
+        contextWindow: 1000000
+        maxTokens: 524288
+        input: [text, image]
+        reasoning: true
+      - id: moon/kimi-k2.6
+        contextWindow: 262144
+        maxTokens: 32000
+        input: [text]
+      - id: moon/kimi-k2.7-code
+        contextWindow: 262144
+        maxTokens: 32000
+        input: [text]
+      - id: moon/kimi-k2.7-code-highspeed
+        contextWindow: 262144
+        maxTokens: 32000
+        input: [text]
+      - id: moon/kimi-k3
+        contextWindow: 1048576
+        maxTokens: 131072
+        input: [text]
+        reasoning: true
+      - id: motion_2.0
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: motion_2.0-fast
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: muse-spark-1.1
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: muse-spark-1.2
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: muse-spark-1.2-contributor
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: muse-spark-1.3
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: muse-spark-1.3-contributor
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: muse-spark-open
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: muse-wonder-1.0
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: mv/mistral-large-4
+        contextWindow: 1000000
+        maxTokens: 262144
+        input: [text]
+        reasoning: true
+      - id: mv/mistral-medium-3-5
+        contextWindow: 262144
+        maxTokens: 32000
+        input: [text]
+        reasoning: true
+      - id: mv/zai-glm-5-3
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text]
+        reasoning: true
+      - id: mv/zai-glm-5-3-flash
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text]
+      - id: nano-banana-2
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: nano-banana-2-lite
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: oai/gpt-5.4
+        contextWindow: 1050000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: oai/gpt-5.4-mini
+        contextWindow: 400000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: oai/gpt-5.5
+        contextWindow: 1050000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: oai/gpt-5.6-luna
+        contextWindow: 1050000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: oai/gpt-5.6-sol
+        contextWindow: 1050000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: oai/gpt-5.6-terra
+        contextWindow: 1050000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: oai/gpt-6-astra
+        contextWindow: 1050000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: oai/gpt-6-luna
+        contextWindow: 1050000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: oai/gpt-6-sol
+        contextWindow: 1050000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: oai/gpt-6.1-sol
+        contextWindow: 1050000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: oai/gpt-6.1-terra
+        contextWindow: 1050000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: ocg/deepseek-v4-flash
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text]
+      - id: ocg/deepseek-v4-pro
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text]
+      - id: ocg/deepseek-v4.1-flash
+        contextWindow: 1000000
+        maxTokens: 393216
+        input: [text, image]
+      - id: ocg/gemini-4-argon-contributor
+        contextWindow: 1048576
+        maxTokens: 65536
+        input: [text, image]
+        reasoning: true
+      - id: ocg/glm-5.3
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text]
+        reasoning: true
+      - id: ocg/glm-5.3-flash
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
+      - id: ocg/gpt-5.6-luna
+        contextWindow: 272000
+        maxTokens: 128000
+        input: [text]
+        reasoning: true
+      - id: ocg/gpt-6-luna
+        contextWindow: 272000
+        maxTokens: 128000
+        input: [text]
+      - id: ocg/grok-4.6
+        contextWindow: 500000
+        maxTokens: 32000
+        input: [text]
+      - id: ocg/grok-4.7
+        contextWindow: 500000
+        maxTokens: 32000
+        input: [text]
+      - id: ocg/hy4-preview
+        contextWindow: 1000000
+        maxTokens: 64000
+        input: [text]
+      - id: ocg/kimi-k2.6
+        contextWindow: 262144
+        maxTokens: 32000
+        input: [text, image]
+      - id: ocg/kimi-k2.7-code
+        contextWindow: 262144
+        maxTokens: 32000
+        input: [text]
+      - id: ocg/kimi-k3
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text, image]
+        reasoning: true
+      - id: ocg/kimi-k3.1-pro
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text, image]
+        reasoning: true
+      - id: ocg/longcat-2.0
+        contextWindow: 1048576
+        maxTokens: 32000
+        input: [text]
+      - id: ocg/mimo-v2.5
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text, image]
+      - id: ocg/mimo-v2.6-flash
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text, image]
+      - id: ocg/mimo-v2.6-pro
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text, image]
+      - id: ocg/minimax-m2.5
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text]
+      - id: ocg/minimax-m2.7
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text]
+      - id: ocg/minimax-m3
+        contextWindow: 1000000
+        maxTokens: 262144
+        input: [text, image]
+      - id: ocg/minimax-m3.1-flash
+        contextWindow: 1000000
+        maxTokens: 512000
+        input: [text, image]
+        reasoning: true
+      - id: ocg/qwen3.7-max
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text]
+      - id: ocg/qwen3.7-plus
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text, image]
+      - id: ocg/qwen3.8-flash
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text, image]
+        reasoning: true
+      - id: ocg/qwen3.8-max
+        contextWindow: 1000000
+        maxTokens: 131072
+        input: [text, image]
+        reasoning: true
+      - id: ocg/space-bunny
+        contextWindow: 1000000
+        maxTokens: 32000
+        input: [text]
+      - id: ocg/step-5-preview
+        contextWindow: 1000000
+        maxTokens: 65536
+        input: [text, image]
+      - id: p-image-ideogram
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: phoenix-v0.9
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: phoenix-v1.0
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: portrait-perfect
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: qwen3.6-flash
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: qwen3.6-max-preview
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: qwen3.6-plus
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: qwen3.7-max
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: qwen3.7-plus
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: qwen3.8-2.4t-a95b
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: qwen3.8-27b
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: qwen3.8-flash
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: qwen3.8-max
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: qwen3.8-max-0902
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: qwen3.8-omni-flash
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: recraft-v4
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: recraft-v4-pro
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: seedance-1.0-pro
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: seedance-1.0-pro-fast
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: seedance-2.0
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: seedance-2.0-fast
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: seedance-2.0-mini
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: seedance-2.5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: seedream-4.0
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: seedream-4.5
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: seedream-5.0-pro
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: space-bunny
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: step-3.5-flash
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: step-5-preview
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: stock-photography
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: veo-3.1-fast-generate-001
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: veo-3.1-generate-001
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: veo-3.1-lite
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: wan-2.6
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: wan-2.7
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: wan-3.0
+        contextWindow: 400000
+        maxTokens: 32000
+        input: [text]
+      - id: zai/glm-4.6v
+        contextWindow: 200000
+        maxTokens: 128000
+        input: [text, image]
+      - id: zai/glm-5.3
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text]
+        reasoning: true
+      - id: zai/glm-5.3-flash
+        contextWindow: 1000000
+        maxTokens: 128000
+        input: [text, image]
+        reasoning: true
